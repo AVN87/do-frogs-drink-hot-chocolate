@@ -1732,6 +1732,20 @@ a { color: var(--teal-deep); }
   .answer-grid { grid-template-columns: 1fr; }
 }
 
+@media (min-width: 861px) and (max-width: 1020px) {
+  .hero-panel {
+    grid-template-columns: 1.05fr .95fr;
+    min-height: 0;
+    padding: clamp(28px, 4.2vw, 46px);
+    gap: 24px;
+  }
+  .hero-copy { max-width: none; }
+  .hero-title { font-size: clamp(3rem, 7.2vw, 5.4rem); }
+  .hero-art { width: 100%; max-width: none; margin: 0; }
+  .hero-frame { width: min(100%, 380px); }
+  .hero-chips li { font-size: .72rem; }
+}
+
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .topbar { min-height: 62px; }

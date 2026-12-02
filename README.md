@@ -1,5 +1,7 @@
 # Do Frogs Drink Hot Chocolate? — Interactive Workbook
 
+**Live site:** https://avn87.github.io/do-frogs-drink-hot-chocolate/
+
 An offline, browser-based winter survival lab for children aged 10–11, based on the picture book by **Etta Kaner**, illustrated by **John Martz** (Owlkids Books).
 
 ## Open it
